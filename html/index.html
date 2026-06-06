@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delivery Service</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container" class="hidden">
+        <div class="menu-panel">
+            <div class="header">
+                <h1 class="title"><span class="icon">📦</span> Delivery Service</h1>
+                <button class="close-btn" id="closeBtn">✕</button>
+            </div>
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="routes"><span class="icon">🗺️</span> Available Routes</button>
+                <button class="tab-btn" data-tab="status"><span class="icon">📊</span> Route Status</button>
+            </div>
+            <div id="routes" class="tab-content active">
+                <div class="routes-container">
+                    <div id="routesList" class="routes-list"></div>
+                </div>
+            </div>
+            <div id="status" class="tab-content">
+                <div class="status-container">
+                    <div id="statusContent" class="status-content"></div>
+                </div>
+            </div>
+            <div class="footer">
+                <button id="startBtn" class="btn btn-primary" style="display: none;"><span class="icon">▶️</span> Start Route</button>
+                <button id="cancelBtn" class="btn btn-danger" style="display: none;"><span class="icon">⏹️</span> Cancel Route</button>
+                <button id="refreshBtn" class="btn btn-secondary"><span class="icon">🔄</span> Refresh</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
